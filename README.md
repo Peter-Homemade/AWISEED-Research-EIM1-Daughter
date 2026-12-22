@@ -704,3 +704,8 @@ This document is an independent research proposal and is not affiliated with or 
 
 *Intelligence enables understanding. Wisdom requires understanding in context.*
 
+## Join the Research Discussion
+
+Questions, alternative interpretations, constructive criticism and research contributions are welcome.
+
+[Join the open research discussion](https://github.com/Peter-Homemade/AWISEED-Research-EIM1-Daughter/discussions/1)
