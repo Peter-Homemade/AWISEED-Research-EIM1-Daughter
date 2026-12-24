@@ -7,6 +7,7 @@
 **Date:** December 22, 2026  
 **Version:** 1.0  
 **Status:** Open research hypothesis — not experimentally validated
+**Research update — December 24, 2026:** [Cultural Inheritance, Recursive Learning and the Missing Semantic Context](research-updates/2026-12-24.md)
 
 ---
 
